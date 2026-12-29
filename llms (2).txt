@@ -1,0 +1,45 @@
+# Yousef Eid Abdelmongy
+
+> Personal portfolio of Yousef Eid Abdelmongy, a machine learning engineer and Computer Science student based in Cairo, Egypt. He builds machine learning models, Arabic document extraction tools, web platforms and ERP systems, completed the DEPI Machine Learning Engineer track, and founded ScaleForce.
+
+## Main page
+
+- [Portfolio home](https://yousefeid.tech/): About, machine learning and data skills, web and ERP projects, work experience, education and certifications, articles, and contact details (email, WhatsApp, LinkedIn, GitHub).
+- [النسخة العربية](https://yousefeid.tech/ar.html): Arabic version of the portfolio homepage.
+
+## Project case studies
+
+- [NawaDoc](https://yousefeid.tech/nawadoc.html): Arabic receipt and document extraction engine (flagship). A photo of an Egyptian receipt becomes structured JSON where every field carries a status and a confidence level; unsure fields go to a human review queue. 86.7% of 120 unseen documents extracted fully correct (95% CI 79.4-91.6), 84.9% of line items (309/364), merchant name 73.3%, date 86.7%. Confidence system with three independent checks (arithmetic, plausibility, second read) caught 30 of 30 total-amount errors on 105 documents at one review field per document. OCR with open weights (Nuqta-0.8B, Apache-2.0) plus deterministic row and field extraction, Decimal money handling with absolute margins. Web review UI, Windows app that runs offline, Android app. Live UI: https://yousefeid1.github.io/nawadoc-ui/ - code: https://github.com/Yousefeid1/nawadoc-desktop - releases: https://github.com/Yousefeid1/nawadoc-desktop/releases
+- [Gold Price Analysis & Prediction](https://yousefeid.tech/gold-price-prediction.html): Machine learning case study - predicting gold prices from 2017-2025 data with Lasso Regression tuned by GridSearchCV; feature engineering (moving averages, daily returns, lag features); evaluated with RMSE, MAE and R-squared. Python, Pandas, scikit-learn.
+- [ERP System for Al Nokhba Stone](https://yousefeid.tech/al-nokhba-erp.html): Browser-based ERP for a marble and granite company - 17 modules and 11 roles covering purchasing, block and slab inventory, manufacturing, export orders, CRM, invoicing, accounting and HR; Arabic RTL dashboard; no backend (localStorage).
+- [Tech Career Roadmap Platform](https://yousefeid.tech/tech-career-roadmap.html): EdTech web platform that helps CS students choose their tech track with organized learning tracks, roadmaps and curated free resources; he led the team and delivered the first working prototype.
+
+## Articles
+
+- [How I Built a Gold Price Prediction Model with Python](https://yousefeid.tech/how-i-built-gold-price-prediction-model.html): First-person story of his first full ML workflow - cleaning the DOJI gold price daily dataset (2017-2025), feature engineering with MA_7, MA_30, Daily_Return and lag features, Lasso Regression tuned with GridSearchCV, evaluated with RMSE, MAE and R-squared.
+- [5 Mistakes I Made in My First Machine Learning Project](https://yousefeid.tech/first-ml-project-mistakes.html): Honest lessons - a KeyError on the date column, a missing target column, one-hot encoding that exploded the data to 5,105 columns, the drop_duplicates trap in time series, and guessing hyperparameters instead of searching.
+
+
+## Other projects
+
+- [Kartona](https://yousefeid1.github.io/kartona/): Arabic donation page for a Ramadan food-box initiative - live counter fed by a public ledger, copy-to-clipboard transfer number, receipt upload, and a build step that bakes the numbers into the HTML so the page works without JavaScript.
+- [ScoutLab](https://yousefeid1.github.io/scoutlab/): Arabic football match-analysis and scouting engine on free StatsBomb open data - match page with the real video, counters, player ratings, formation read, weaknesses ranked by expected goals and a proposed plan; engine kept separate from the Flask web layer. Code: https://github.com/Yousefeid1/scoutlab
+- [Gait Cycle Lab](https://yousefeid1.github.io/gait-cycle-lab/): single-page interactive quiz on the gait cycle - four modules with instant scoring.
+- [AI311 8-puzzle solver](https://github.com/Yousefeid1/ai311-8-puzzle): 8-puzzle with BFS, DFS (depth cap) and A* (Manhattan), a Tkinter interface, 13 tests and a measured comparison over 20 seeded boards. Python.
+- [CS319 chat systems](https://github.com/Yousefeid1/cs319-os-chat-systems): two chat systems in C - a multithreaded TCP server with private messages plus console and GTK3 clients, and a SysV shared-memory version with semaphores.
+- [ERP System for Al Nokhba Stone](https://github.com/Yousefeid1/ERB-Marble): code for the ERP described above.
+- [Al Nokhba Stone website](https://alnokhbastone.com): marble and granite export company website, English, Arabic and Italian.
+
+## CV
+
+- [Download CV (PDF)](https://github.com/Yousefeid1/Portofolio/releases/download/cv/2-Yousef_Eid_CV.pdf): Machine Learning Engineer resume - 4+ years of business experience, DEPI ML track, ML, web and ERP projects.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/yousef-eid-81b773297): Professional profile and experience.
+- [GitHub](https://github.com/Yousefeid1): Source code and projects.
+
+## Contact
+
+- Email: yousefeid12006@gmail.com
+- WhatsApp / Phone: +20 100 111 8694
