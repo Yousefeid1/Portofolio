@@ -133,6 +133,20 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);ba
 .mini h4{font-size:1rem;margin-bottom:6px}
 .mini p{color:var(--mut);font-size:.87rem;margin-bottom:10px}
 
+/* FLAGSHIP */
+.flag{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s;position:relative;box-shadow:0 1px 0 rgba(255,255,255,.04) inset}
+.flag:hover{border-color:rgba(240,180,41,.45);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.flag-media{background:#080b12;border-bottom:1px solid var(--line);overflow:hidden}
+.flag-media img{width:100%;height:auto;display:block}
+.flag-body{padding:32px 34px 34px}
+.flag-body h3{font-size:1.6rem;margin-bottom:10px}
+.flag-body p{color:var(--mut);font-size:.98rem;max-width:740px}
+.flag a.link{color:var(--gold);font-size:.88rem;font-weight:600}
+.flag a.link:hover{text-decoration:underline}
+@media(max-width:700px){.flag-body{padding:24px 22px 26px}}
+.proj-img{margin:-26px -26px 18px;background:#080b12;border-bottom:1px solid var(--line);overflow:hidden}
+.proj-img img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;display:block}
+
 /* ARTICLES */
 .art-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
 @media(max-width:760px){.art-row{grid-template-columns:1fr}}
@@ -303,7 +317,42 @@ section,header,footer{position:relative;z-index:1}
       <h2 class="h2">مشاريعي</h2>
       <p class="sub">تعلم آلة ومنصات ويب وأنظمة أعمال كاملة، مبنية من البداية إلى النهاية.</p>
     </div>
+    <div class="flag reveal">
+      <div class="flag-media"><img src="nawadoc-review.png" alt="واجهة مراجعة NawaDoc: إيصال عربي جانب الحقول المستخرجة، وكل حقل فلوس معلَّم مؤكد أو متضارب أو غير محقق" width="1280" height="720" loading="lazy"></div>
+      <div class="flag-body">
+        <div class="kicker k-gold">المشروع الرئيسي &middot; ذكاء مستندات عربي &middot; 2026</div>
+        <h3>NawaDoc</h3>
+        <p>صورة إيصال مصري تدخل، وJSON منظّم يخرج، وكل حقل معاه حالة ودرجة ثقة. أي حقل المحرّك مش متأكد منه بيروح لطابور مراجعة بشرية بدل ما يتخزن غلط. مبني للورق العربي المطبوع: أرقام عربية-هندية، فواصل عشرية عربية، وجداول بنود مش ثابتة الشكل.</p>
+        <div class="stat-row" style="margin:20px 0 2px">
+          <div class="stat"><b>86.7%</b><small>مستند صحيح بالكامل من 120 مستند غير مشوف</small></div>
+          <div class="stat"><b>84.9%</b><small>من البنود (309 / 364)</small></div>
+          <div class="stat"><b>30/30</b><small>أخطاء في الإجمالي اتلقطت</small></div>
+        </div>
+        <div class="tags"><span class="tag2">Python</span><span class="tag2">OCR</span><span class="tag2">Arabic NLP</span><span class="tag2">Computer Vision</span><span class="tag2">React</span><span class="tag2">Java</span></div>
+        <div class="btn-row" style="margin-top:auto">
+          <a class="btn btn-gold" href="nawadoc.html">اقرأ دراسة الحالة (إنجليزي) &larr;</a>
+          <a class="btn btn-ghost" href="https://yousefeid1.github.io/nawadoc-ui/" target="_blank" rel="noopener">واجهة المراجعة المباشرة</a>
+        </div>
+        <p style="margin-top:14px;font-size:.85rem"><a class="link" href="https://github.com/Yousefeid1/nawadoc-desktop" target="_blank" rel="noopener">جيت هب &larr;</a> &nbsp;&middot;&nbsp; <a class="link" href="https://github.com/Yousefeid1/nawadoc-desktop/releases" target="_blank" rel="noopener">إصدارات ويندوز وأندرويد &larr;</a></p>
+      </div>
+    </div>
     <div class="feat">
+      <div class="proj reveal">
+        <div class="kicker k-cyan">ويب عربي &middot; صفحة تبرعات</div>
+        <h3>كرتونة</h3>
+        <p>صفحة تبرع لمبادرة كراتين رمضان بالعربي: عدّاد مباشر بيتغذى من دفتر تحويلات علني، ورقم تحويل يتنسخ بضغطة، وفورم لرفع صورة التحويل، وخطوة بناء بتكتب الأرقام جوه الصفحة نفسها فتفضل مقروءة حتى لو الجافاسكريبت مقفول.</p>
+        <div class="tags"><span class="tag2">HTML</span><span class="tag2">JavaScript</span><span class="tag2">RTL</span><span class="tag2">Static Site</span></div>
+        <a class="link" href="https://yousefeid1.github.io/kartona/" target="_blank" rel="noopener">الصفحة المباشرة &larr;</a>
+        <a class="link" style="margin-top:4px" href="https://github.com/Yousefeid1/kartona" target="_blank" rel="noopener">جيت هب &larr;</a>
+      </div>
+      <div class="proj reveal">
+        <div class="kicker k-violet">تحليل مباريات &middot; Python</div>
+        <h3>ScoutLab</h3>
+        <p>محرك تحليل مباريات وتقارير سكاوتنج بالعربي على بيانات StatsBomb المفتوحة المجانية: صفحة مباراة فيها الفيديو الحقيقي والعدّادات وتقييم اللاعبين، وقراءة للتشكيل، ونقاط الضعف مرتبة بالـxG، وخطة مقترحة. المحرك مفصول عن طبقة الويب (Flask) فبيشتغل من غيرها.</p>
+        <div class="tags"><span class="tag2">Python</span><span class="tag2">Flask</span><span class="tag2">StatsBomb</span><span class="tag2">xG</span><span class="tag2">Arabic RTL</span></div>
+        <a class="link" href="https://yousefeid1.github.io/scoutlab/" target="_blank" rel="noopener">صفحة المشروع &larr;</a>
+        <a class="link" style="margin-top:4px" href="https://github.com/Yousefeid1/scoutlab" target="_blank" rel="noopener">جيت هب &larr;</a>
+      </div>
       <div class="proj reveal">
         <div class="kicker k-gold">تعلم آلة &middot; مشروع جامعي</div>
         <h3>تحليل وتوقع أسعار الذهب</h3>
@@ -317,7 +366,7 @@ section,header,footer{position:relative;z-index:1}
         <p>نظام ERP يعمل من المتصفح لشركة رخام وجرانيت: مشتريات ومخزون (بلوكات خام وألواح مع تتبع الألواح) ومراحل تصنيع وتكاليفها، وأوامر تصدير وعروض أسعار، وCRM وفواتير، ومحاسبة وموارد بشرية، مع تقارير أرباح وخسائر وميزانية عمومية وتدفقات نقدية وتقييم مخزون FIFO/متوسط، ولوحة تحكم عربية.</p>
         <div class="tags"><span class="tag2">ERP</span><span class="tag2">Accounting</span><span class="tag2">Inventory</span><span class="tag2">CRM</span><span class="tag2">Arabic UI</span></div>
         <a class="link" href="al-nokhba-erp.html">اقرأ دراسة الحالة (إنجليزي) &larr;</a>
-        <a class="link" href="https://github.com/Yousefeid1/ERB-Marble" target="_blank" rel="noopener">جيت هب &larr;</a>
+        <a class="link" style="margin-top:4px" href="https://github.com/Yousefeid1/ERB-Marble" target="_blank" rel="noopener">جيت هب &larr;</a>
       </div>
       <div class="proj reveal">
         <div class="kicker k-violet">منصة ويب &middot; قائد فريق</div>
@@ -325,6 +374,28 @@ section,header,footer{position:relative;z-index:1}
         <p>منصة تساعد طلاب علوم الحاسب الذين لا يعرفون أي مسار تقني يختارونه: مسارات تعلم منظمة، وخرائط طريق واضحة، وأفضل المصادر المجانية من يوتيوب ومنصات التعلم. قدت الفريق وسلّمنا أول نموذج أولي شغال.</p>
         <div class="tags"><span class="tag2">Web Platform</span><span class="tag2">Team Leadership</span><span class="tag2">EdTech</span></div>
         <a class="link" href="tech-career-roadmap.html">اقرأ دراسة الحالة (إنجليزي) &larr;</a>
+      </div>
+      <div class="proj reveal">
+        <div class="kicker k-gold">اختبار تفاعلي &middot; ميكانيكا الحركة</div>
+        <h3>Gait Cycle Lab</h3>
+        <p>اختبار من صفحة واحدة عن دورة المشي (Gait Cycle): أربع وحدات، وتصحيح ودرجات فورية وعدّاد للمجموع، بيفتح من لينك على أي موبايل أو لابتوب من غير أي تثبيت.</p>
+        <div class="tags"><span class="tag2">HTML</span><span class="tag2">JavaScript</span><span class="tag2">Education</span></div>
+        <a class="link" href="https://yousefeid1.github.io/gait-cycle-lab/" target="_blank" rel="noopener">جرّب الاختبار &larr;</a>
+        <a class="link" style="margin-top:4px" href="https://github.com/Yousefeid1/gait-cycle-lab" target="_blank" rel="noopener">جيت هب &larr;</a>
+      </div>
+      <div class="proj reveal">
+        <div class="kicker k-cyan">ذكاء اصطناعي &middot; مشروع جامعي</div>
+        <h3>AI311 &mdash; حل الـ 8-puzzle</h3>
+        <p>لعبة 8-puzzle تقدر تلعبها أو تسلّمها لخوارزمية بحث: BFS، وDFS بحد أقصى للعمق، وA* بدالة Manhattan، مع واجهة Tkinter بتحرّك الحل خطوة بخطوة، و13 اختبار، ومقارنة مقاسة بين الخوارزميات الثلاثة على 20 لوحة ببذرة ثابتة.</p>
+        <div class="tags"><span class="tag2">Python</span><span class="tag2">A*</span><span class="tag2">BFS / DFS</span><span class="tag2">Tkinter</span></div>
+        <a class="link" href="https://github.com/Yousefeid1/ai311-8-puzzle" target="_blank" rel="noopener">جيت هب &larr;</a>
+      </div>
+      <div class="proj reveal">
+        <div class="kicker k-violet">أنظمة تشغيل &middot; C</div>
+        <h3>CS319 &mdash; نظاما شات بلغة C</h3>
+        <p>نظامين شات بلغة C: سيرفر TCP متعدد الخيوط فيه رسائل خاصة، وعميل console وعميل GTK3، ونسخة تانية على الذاكرة المشتركة SysV مع سيمافورات. الاتنين معاهم خطوات البناء والتوثيق.</p>
+        <div class="tags"><span class="tag2">C</span><span class="tag2">Sockets</span><span class="tag2">Threads</span><span class="tag2">Shared Memory</span><span class="tag2">GTK3</span></div>
+        <a class="link" href="https://github.com/Yousefeid1/cs319-os-chat-systems" target="_blank" rel="noopener">جيت هب &larr;</a>
       </div>
     </div>
     <div class="mini-row">
