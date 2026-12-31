@@ -22,7 +22,6 @@
 
 ## Other projects
 
-- [Kartona](https://yousefeid1.github.io/kartona/): Arabic donation page for a Ramadan food-box initiative - live counter fed by a public ledger, copy-to-clipboard transfer number, receipt upload, and a build step that bakes the numbers into the HTML so the page works without JavaScript.
 - [ScoutLab](https://yousefeid1.github.io/scoutlab/): Arabic football match-analysis and scouting engine on free StatsBomb open data - match page with the real video, counters, player ratings, formation read, weaknesses ranked by expected goals and a proposed plan; engine kept separate from the Flask web layer. Code: https://github.com/Yousefeid1/scoutlab
 - [Gait Cycle Lab](https://yousefeid1.github.io/gait-cycle-lab/): single-page interactive quiz on the gait cycle - four modules with instant scoring.
 - [AI311 8-puzzle solver](https://github.com/Yousefeid1/ai311-8-puzzle): 8-puzzle with BFS, DFS (depth cap) and A* (Manhattan), a Tkinter interface, 13 tests and a measured comparison over 20 seeded boards. Python.
@@ -43,3 +42,4 @@
 
 - Email: yousefeid12006@gmail.com
 - WhatsApp / Phone: +20 100 111 8694
+
